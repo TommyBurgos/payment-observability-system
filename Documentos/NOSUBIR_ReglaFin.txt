@@ -1,0 +1,11 @@
+Hasta aquí llegamos en este chat.
+
+Antes de cerrar, indícame:
+
+1) Qué archivos de documentación debo actualizar
+2) Qué cambios debo registrar en decision_log.md
+3) Qué debo agregar a current_status.md
+4) Si cambió algo en la arquitectura
+5) Si debo actualizar alert_rules o incident_catalog
+
+Luego genera el contenido actualizado listo para copiar.

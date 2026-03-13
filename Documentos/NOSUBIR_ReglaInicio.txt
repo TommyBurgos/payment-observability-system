@@ -1,0 +1,9 @@
+Este proyecto es un sistema de monitoreo y alertas para sistemas de pagos.
+
+Primero lee:
+
+docs/00_project_vision.md
+docs/01_current_status.md
+docs/03_decision_log.md
+
+Luego resume el estado actual del sistema antes de continuar.
